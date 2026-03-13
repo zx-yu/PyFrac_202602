@@ -1,0 +1,35 @@
+{
+  "domain_side_m": 10.0,
+  "nx": 101,
+  "ny": 101,
+  "rock_name": "sandstone",
+  "E_Pa": 20760000000.0,
+  "nu": 0.2,
+  "KIC_Pa_sqrt_m": 600000.0,
+  "sigma0_Pa": 2000000.0,
+  "minimum_width_m": 1e-09,
+  "use_gravity": true,
+  "fracture_diam_m": 0.5,
+  "net_pressure_init_Pa": 100000.0,
+  "T_END_s": 3600.0,
+  "pause_dt_s": 30.0,
+  "mu_schedule": {
+    "t_s": [
+      0.0,
+      300.0,
+      1800.0,
+      3600.0
+    ],
+    "mu_Pa_s": [
+      3.0,
+      5.0,
+      12.0,
+      18.0
+    ]
+  },
+  "fluid_density": 1800.0,
+  "Q0_m3_s": 2e-06,
+  "Q_eps_m3_s": 1e-10,
+  "T_ramp_s": 30.0,
+  "fixed_dt_s": 2.0
+}

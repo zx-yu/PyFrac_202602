@@ -1,0 +1,8 @@
+{
+  "name": "sandstone",
+  "E_Pa": 20760000000.0,
+  "nu": 0.2,
+  "KIC_Pa_sqrt_m": 600000.0,
+  "sigma0_Pa": 1000000.0,
+  "minimum_width_m": 1e-09
+}
