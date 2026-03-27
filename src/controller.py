@@ -891,7 +891,7 @@ class Controller:
             if Frac.time + tmStp_to_attempt > 1.01 * self.sim_prop.finalTime:
                 log.info(repr(Frac.time + tmStp_to_attempt))
                 return status, Fr
-            print('\n')
+            # print('\n')
             log.info('Evaluating solution at time = ' + repr(Frac.time+tmStp_to_attempt) + " ...")
             log.debug("Attempting time step of " + repr(tmStp_to_attempt) + " sec...")
 

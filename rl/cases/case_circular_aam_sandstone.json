@@ -11,7 +11,7 @@
   "use_gravity": true,
   "fracture_diam_m": 0.5,
   "net_pressure_init_Pa": 100000.0,
-  "T_END_s": 3600.0,
+  "T_END_s": 2000.0,
   "pause_dt_s": 30.0,
   "mu_schedule": {
     "t_s": [
